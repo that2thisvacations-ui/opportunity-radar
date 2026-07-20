@@ -1,0 +1,8 @@
+# Build-week video production sources, dependencies, and rendered media are not
+# runtime assets for the Next.js application.
+video/
+
+# Repository-only documentation and local database setup are not needed by the
+# Vercel build.
+docs/
+supabase/

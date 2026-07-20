@@ -6,12 +6,31 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run lint && npm run typecheck && npm run test && npm run build",
+    "demo:reset": "node scripts/reset-demo.mjs",
+    "video:install": "npm --prefix video install",
+    "video:capture": "npm --prefix video run capture",
+    "video:preview": "npm --prefix video run preview",
+    "video:render:180": "npm --prefix video run render:180",
+    "video:render:60": "npm --prefix video run render:60",
+    "video:render:30": "npm --prefix video run render:30",
+    "video:render:all": "npm --prefix video run render:all",
+    "video:validate": "npm --prefix video run validate",
+    "video:clean": "npm --prefix video run clean"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.109.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.25.0",
     "next": "16.2.10",
+    "openai": "^6.48.0",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "tailwind-merge": "^3.6.0",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -21,6 +40,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.10",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^4.1.10"
   }
 }

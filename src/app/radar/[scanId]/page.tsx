@@ -1,0 +1,29 @@
+"use client";
+
+import { useSearchParams } from "next/navigation";
+import { useState } from "react";
+import { AlertTriangle, ArrowRightLeft, BrainCircuit, Check, ChevronDown, ListFilter, ShieldX } from "lucide-react";
+import { PageShell } from "@/components/page-shell";
+import { OpportunityCard } from "@/components/opportunity-card";
+import { FutureOutlookPanel } from "@/components/future-outlook-panel";
+import { Button } from "@/components/ui/button";
+import { demoProfiles, futureOutlooks, opportunitiesFor, rejectedByProfile, scanSummaryByProfile } from "@/lib/demo-data";
+import type { ProfileKey } from "@/lib/types";
+import { clientStore, track } from "@/lib/client-store";
+
+const validProfiles: ProfileKey[] = ["side_hustler", "photographer", "nurse", "plumber", "consultant"];
+export default function ScanResults() {
+  const params = useSearchParams(); const raw = params.get("profile") as ProfileKey; const initial = validProfiles.includes(raw) ? raw : "side_hustler";
+  const [profileKey, setProfileKey] = useState<ProfileKey>(initial); const [showRejected, setShowRejected] = useState(true);
+  const profile = demoProfiles[profileKey]; const results = opportunitiesFor(profileKey); const rejected = rejectedByProfile[profileKey]; const summary = scanSummaryByProfile[profileKey]; const outlook = futureOutlooks[profileKey];
+  function switchProfile() { const next = profileKey === "side_hustler" ? "plumber" : "side_hustler"; setProfileKey(next); clientStore.setProfile(next); track("secondary_profile_selected", { from: profileKey, to: next }); window.history.replaceState(null, "", `?profile=${next}`); }
+  return <PageShell><section className="border-b border-[#26383b] bg-[#08100f]"><div className="shell py-8"><div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between"><div><div className="eyebrow flex items-center gap-2"><span className="size-2 rounded-full bg-[#78f0a7]" />Opportunity signals · Prepared demo evidence</div><h1 className="mt-3 text-3xl font-black text-white sm:text-5xl">Your opportunity landscape</h1><p className="mt-2 text-lg font-semibold text-[#78f0a7]">{profile.profileLabel || profile.profession} · {profile.profession}</p><p className="mt-2 max-w-3xl text-[#8fa1a3]">Opportunity Radar is analyzing programs, training, funding paths, and adjacent income opportunities based on your skills, location, schedule, budget, and goals.</p></div><Button variant="secondary" onClick={switchProfile}><ArrowRightLeft size={17} />Switch to {profileKey === "side_hustler" ? "Local Tradesperson" : "Side Hustler"}</Button></div>
+      <div className="mt-7 grid grid-cols-2 gap-px overflow-hidden rounded-[7px] border border-[#26383b] bg-[#26383b] sm:grid-cols-4">{[[summary.reviewed, "Signals reviewed"], [summary.rejected, "Filtered"], [summary.viable, "Viable"], [summary.priority, "Priority"]].map(([v, l]) => <div key={l} className="bg-[#0b1518] px-4 py-3"><span className="font-mono text-xl font-black text-white">{v}</span><span className="ml-2 text-xs text-[#8fa1a3]">{l}</span></div>)}</div>
+    </div></section>
+    <section className="shell py-8"><div className="flex flex-wrap items-center justify-between gap-4"><div><div className="eyebrow">Preparedness snapshot · High-priority matches</div><p className="mt-2 text-sm text-[#8fa1a3]">Ranked by skill fit, income relevance, schedule, budget, time-to-action, learning value, resilience, eligibility, evidence, location, and risk.</p></div><Button variant="ghost"><ListFilter size={16} />Opportunity fit <ChevronDown size={14} /></Button></div>
+      {results.length ? <div className="mt-6 grid gap-3">{results.map((item, i) => <OpportunityCard key={item.id} item={item} rank={i + 1} />)}</div> : <div className="panel mt-6 p-10 text-center"><AlertTriangle className="mx-auto text-[#f1bf63]" /><h2 className="mt-4 text-xl font-bold">No evidence-ready matches</h2><p className="mt-2 text-[#8fa1a3]">The current source catalog does not contain a defensible match for this profile.</p></div>}
+      {outlook ? <FutureOutlookPanel outlook={outlook} /> : results.some((x) => x.sourceKind === "inference") && <div className="mt-8 border-l-2 border-[#f1bf63] bg-[#18160f] p-5"><div className="flex items-center gap-2 font-mono text-xs font-bold uppercase text-[#f1bf63]"><BrainCircuit size={17} />AI Future Outlook · strategic inference</div><p className="mt-2 max-w-3xl text-sm leading-6 text-[#b8b29e]">These are reasoned opportunities, not confirmed listings. Evidence, assumptions, confidence, and validation steps remain visible.</p></div>}
+      <div className="mt-10"><button onClick={() => setShowRejected(!showRejected)} className="flex w-full items-center justify-between border-y border-[#26383b] py-5 text-left"><span className="flex items-center gap-3"><ShieldX className="text-[#ff7c72]" size={20} /><span><strong className="block text-white">Weak signals filtered out</strong><span className="text-sm text-[#8fa1a3]">Expired, unverifiable, out-of-bounds, or too vague to act on</span></span></span><ChevronDown className={`transition ${showRejected ? "rotate-180" : ""}`} size={18} /></button>{showRejected && <div className="divide-y divide-[#26383b]">{rejected.map((item) => <div key={item.id} className="grid gap-2 py-4 sm:grid-cols-[1fr_auto] sm:items-center"><div><h3 className="font-semibold text-[#c8d5d6] line-through decoration-[#804f4a]">{item.title}</h3><p className="mt-1 text-sm text-[#8fa1a3]">{item.organization} · {item.reason}</p></div><span className="font-mono text-xs font-bold text-[#ff7c72]">{item.score} / Reject</span></div>)}</div>}</div>
+      <div className="mt-8 flex items-center gap-2 text-xs text-[#718386]"><Check size={14} className="text-[#78f0a7]" />Source records and AI-derived claims are labeled throughout this result set.</div>
+    </section></PageShell>;
+}

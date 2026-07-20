@@ -1,0 +1,6 @@
+import { fail, ok } from "@/lib/api";
+import { scanSummaryByProfile } from "@/lib/demo-data";
+import { scanStages } from "@/lib/scan";
+import type { ProfileKey, ScanRecord } from "@/lib/types";
+
+export async function GET(request: Request) { const url = new URL(request.url); const scanId = url.searchParams.get("scanId"); const startedAt = Number(url.searchParams.get("startedAt")); const profileKey = (url.searchParams.get("profileKey") || "side_hustler") as ProfileKey; if (!scanId || !startedAt || Number.isNaN(startedAt)) return fail("scanId and startedAt are required.", 422, "VALIDATION_ERROR"); const elapsed = Date.now() - startedAt; const progress = Math.min(100, Math.round(elapsed / 65)); const stageIndex = Math.min(scanStages.length - 1, Math.floor(progress / 13)); const current = scanStages[stageIndex]; const summary = scanSummaryByProfile[profileKey] || scanSummaryByProfile.side_hustler; const scan: ScanRecord = { id: scanId, profileKey, status: progress >= 100 ? "complete" : current.status, progress, stage: current.label, reviewed: Math.round(summary.reviewed * progress / 100), rejected: Math.round(summary.rejected * progress / 100), viable: Math.round(summary.viable * progress / 100), priority: Math.round(summary.priority * progress / 100), createdAt: new Date(startedAt).toISOString() }; return ok({ scan, sourceMode: "prepared-demo-catalog" }); }

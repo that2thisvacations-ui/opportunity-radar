@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+/video/node_modules
 /.pnp
 .pnp.*
 .yarn/*
@@ -19,6 +20,8 @@
 
 # production
 /build
+/video/output/*
+!/video/output/.gitkeep
 
 # misc
 .DS_Store
