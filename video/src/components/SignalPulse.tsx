@@ -1,0 +1,4 @@
+import { interpolate, useCurrentFrame } from "remotion";
+import { theme } from "../styles/theme";
+
+export const SignalPulse = ({ x, y, delay = 0, color = theme.green, label }: { x: number; y: number; delay?: number; color?: string; label?: string }) => { const frame = useCurrentFrame(); const phase = Math.max(0, (frame - delay) % 60); return <div style={{ position: "absolute", left: x, top: y, display: "flex", alignItems: "center", gap: 12, opacity: interpolate(frame, [delay, delay + 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}><div style={{ width: 14, height: 14, borderRadius: "50%", background: color, boxShadow: `0 0 0 ${interpolate(phase, [0, 58], [0, 26])}px ${color}${Math.round(interpolate(phase, [0, 58], [80, 0])).toString(16).padStart(2, "0")}` }} />{label && <span style={{ color: theme.pale, fontSize: 22, fontWeight: 650, letterSpacing: 1.5 }}>{label}</span>}</div>; };

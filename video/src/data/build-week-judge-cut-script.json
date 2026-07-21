@@ -1,0 +1,215 @@
+{
+  "durationSeconds": 147,
+  "sections": [
+    {
+      "id": "judge-signal-hook",
+      "scene": "signal",
+      "start": 3,
+      "end": 10,
+      "text": "The future does not wait. New opportunities are already moving. Most people never see them.",
+      "phrases": [
+        { "text": "The future does not wait.", "pauseAfter": 0.3, "captionChunks": ["The future does not wait."] },
+        { "text": "New opportunities are already moving.", "pauseAfter": 0.25, "captionChunks": ["New opportunities are already moving."] },
+        { "text": "Most people never see them.", "pauseAfter": 0.45, "captionChunks": ["Most people never see them."] }
+      ]
+    },
+    {
+      "id": "judge-product-reveal",
+      "scene": "signal",
+      "start": 10,
+      "end": 15,
+      "text": "Opportunity Radar changes that.",
+      "phrases": [
+        { "text": "Opportunity Radar changes that.", "pauseAfter": 0.2, "captionChunks": ["Opportunity Radar changes that."] }
+      ]
+    },
+    {
+      "id": "judge-meet-marcus",
+      "scene": "marcus",
+      "start": 15,
+      "end": 21,
+      "text": "Meet Marcus, a customer service representative in Las Vegas.",
+      "phrases": [
+        { "text": "Meet Marcus, a customer service representative in Las Vegas.", "pauseAfter": 0.2, "captionChunks": ["Meet Marcus, a customer service", "representative in Las Vegas."] }
+      ]
+    },
+    {
+      "id": "judge-marcus-constraints",
+      "scene": "marcus",
+      "start": 21,
+      "end": 30,
+      "text": "He wants twenty-five hundred dollars in additional monthly income. He has evenings, weekends, and a three-hundred-dollar starting budget.",
+      "phrases": [
+        { "text": "He wants twenty-five hundred dollars in additional monthly income.", "pauseAfter": 0.2, "captionChunks": ["He wants twenty-five hundred dollars", "in additional monthly income."] },
+        { "text": "He has evenings, weekends, and a three-hundred-dollar starting budget.", "pauseAfter": 0.25, "captionChunks": ["He has evenings, weekends,", "and a three-hundred-dollar starting budget."] }
+      ]
+    },
+    {
+      "id": "judge-ai-preparation",
+      "scene": "marcus",
+      "start": 30,
+      "end": 38.5,
+      "text": "He knows AI may change parts of his work, but he does not know where to begin preparing.",
+      "phrases": [
+        { "text": "He knows AI may change parts of his work, but he does not know where to begin preparing.", "pauseAfter": 0.25, "captionChunks": ["He knows AI may change", "parts of his work,", "but he does not know", "where to begin preparing."] }
+      ]
+    },
+    {
+      "id": "judge-start-with-marcus",
+      "scene": "discovery",
+      "start": 38.5,
+      "end": 44,
+      "text": "Opportunity Radar begins with Marcus, not a generic search box.",
+      "phrases": [
+        { "text": "Opportunity Radar begins with Marcus, not a generic search box.", "pauseAfter": 0.2, "captionChunks": ["Opportunity Radar begins with Marcus,", "not a generic search box."] }
+      ]
+    },
+    {
+      "id": "judge-profile-attributes",
+      "scene": "discovery",
+      "start": 44,
+      "end": 51,
+      "text": "It analyzes his skills, goals, schedule, budget, and location.",
+      "phrases": [
+        { "text": "It analyzes his skills, goals, schedule, budget, and location.", "pauseAfter": 0.22, "captionChunks": ["It analyzes his skills, goals,", "schedule, budget, and location."] }
+      ]
+    },
+    {
+      "id": "judge-explainable-scoring",
+      "scene": "discovery",
+      "start": 51,
+      "end": 60,
+      "text": "Then it builds a personalized opportunity profile and ranks relevant options using explainable scoring.",
+      "phrases": [
+        { "text": "Then it builds a personalized opportunity profile and ranks relevant options using explainable scoring.", "pauseAfter": 0.22, "captionChunks": ["Then it builds a personalized", "opportunity profile and ranks", "relevant options using explainable scoring."] }
+      ]
+    },
+    {
+      "id": "judge-result-detail",
+      "scene": "discovery",
+      "start": 60,
+      "end": 70,
+      "text": "Each result shows why it matches, the supporting evidence, expected effort, estimated cost, and practical first steps.",
+      "phrases": [
+        { "text": "Each result shows why it matches, the supporting evidence, expected effort, estimated cost, and practical first steps.", "pauseAfter": 0.22, "captionChunks": ["Each result shows why it matches,", "the supporting evidence, expected effort,", "estimated cost, and practical first steps."] }
+      ]
+    },
+    {
+      "id": "judge-evidence-separation",
+      "scene": "discovery",
+      "start": 70,
+      "end": 79,
+      "text": "Verified information stays separate from AI strategic guidance. Users can see what is known and what still requires verification.",
+      "phrases": [
+        { "text": "Verified information stays separate from AI strategic guidance.", "pauseAfter": 0.2, "captionChunks": ["Verified information stays separate", "from AI strategic guidance."] },
+        { "text": "Users can see what is known and what still requires verification.", "pauseAfter": 0.25, "captionChunks": ["Users can see what is known", "and what still requires verification."] }
+      ]
+    },
+    {
+      "id": "judge-future-outlook",
+      "scene": "action",
+      "start": 79,
+      "end": 87.5,
+      "text": "The AI Future Outlook shows how Marcus’s work may evolve without pretending to predict the future.",
+      "phrases": [
+        { "text": "The AI Future Outlook shows how Marcus’s work may evolve without pretending to predict the future.", "pauseAfter": 0.2, "captionChunks": ["The AI Future Outlook shows", "how Marcus’s work may evolve", "without pretending to predict the future."] }
+      ]
+    },
+    {
+      "id": "judge-preparation",
+      "scene": "action",
+      "start": 87.5,
+      "end": 90,
+      "text": "Preparation beats prediction.",
+      "phrases": [
+        { "text": "Preparation beats prediction.", "pauseAfter": 0.45, "captionChunks": ["Preparation beats prediction."] }
+      ]
+    },
+    {
+      "id": "judge-transition-plan",
+      "scene": "action",
+      "start": 90,
+      "end": 99,
+      "text": "The Opportunity Transition Plan turns discovery into action: immediate steps, short experiments, and longer-term pathways.",
+      "phrases": [
+        { "text": "The Opportunity Transition Plan turns discovery into action:", "pauseAfter": 0.2, "captionChunks": ["The Opportunity Transition Plan", "turns discovery into action:"] },
+        { "text": "immediate steps,", "pauseAfter": 0.25, "captionChunks": ["immediate steps,"] },
+        { "text": "short experiments,", "pauseAfter": 0.25, "captionChunks": ["short experiments,"] },
+        { "text": "and longer-term pathways.", "pauseAfter": 0.3, "captionChunks": ["and longer-term pathways."] }
+      ]
+    },
+    {
+      "id": "judge-clear-next-move",
+      "scene": "action",
+      "start": 99,
+      "end": 105,
+      "text": "Opportunity is useful. A clear next move is better.",
+      "phrases": [
+        { "text": "Opportunity is useful.", "pauseAfter": 0.2, "captionChunks": ["Opportunity is useful."] },
+        { "text": "A clear next move is better.", "pauseAfter": 0.25, "captionChunks": ["A clear next move is better."] }
+      ]
+    },
+    {
+      "id": "judge-built-with",
+      "scene": "codex",
+      "start": 105,
+      "end": 111,
+      "text": "Opportunity Radar was built with Codex and GPT-5.6.",
+      "phrases": [
+        { "text": "Opportunity Radar was built with Codex and GPT-5.6.", "pauseAfter": 0.2, "captionChunks": ["Opportunity Radar was built", "with Codex and GPT-5.6."] }
+      ]
+    },
+    {
+      "id": "judge-codex-contribution",
+      "scene": "codex",
+      "start": 111,
+      "end": 121,
+      "text": "Codex accelerated the application, scoring engine, automation, testing, video pipeline, documentation, and deployment.",
+      "phrases": [
+        { "text": "Codex accelerated the application, scoring engine, automation, testing, video pipeline, documentation, and deployment.", "pauseAfter": 0.2, "captionChunks": ["Codex accelerated the application,", "scoring engine, automation, and testing,", "video pipeline, documentation, and deployment."] }
+      ]
+    },
+    {
+      "id": "judge-gpt-contribution",
+      "scene": "codex",
+      "start": 121,
+      "end": 130,
+      "text": "GPT-5.6 helped shape the opportunity intelligence, responsible AI language, product reasoning, and user experience.",
+      "phrases": [
+        { "text": "GPT-5.6 helped shape the opportunity intelligence, responsible AI language, product reasoning, and user experience.", "pauseAfter": 0.25, "captionChunks": ["GPT-5.6 helped shape the", "opportunity intelligence, responsible AI language,", "product reasoning, and user experience."] }
+      ]
+    },
+    {
+      "id": "judge-next-opportunity",
+      "scene": "close",
+      "start": 130,
+      "end": 136,
+      "text": "The next opportunity is already out there.",
+      "phrases": [
+        { "text": "The next opportunity is already out there.", "pauseAfter": 0.4, "captionChunks": ["The next opportunity is", "already out there."] }
+      ]
+    },
+    {
+      "id": "judge-discover-it",
+      "scene": "close",
+      "start": 136,
+      "end": 140,
+      "text": "The question is whether you will discover it.",
+      "phrases": [
+        { "text": "The question is whether", "pauseAfter": 0.12, "captionChunks": ["The question is whether"] },
+        { "text": "you will discover it.", "pauseAfter": 0.4, "captionChunks": ["you will discover it."] }
+      ]
+    },
+    {
+      "id": "judge-final-lockup",
+      "scene": "close",
+      "start": 140,
+      "end": 147,
+      "text": "Opportunity Radar. Discover your next opportunity before you need it.",
+      "phrases": [
+        { "text": "Opportunity Radar.", "pauseAfter": 0.4, "captionChunks": ["Opportunity Radar."] },
+        { "text": "Discover your next opportunity before you need it.", "pauseAfter": 0.02, "captionChunks": ["Discover your next opportunity", "before you need it."] }
+      ]
+    }
+  ]
+}

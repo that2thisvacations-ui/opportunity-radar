@@ -1,0 +1,380 @@
+[
+  {
+    "sectionId": "judge-signal-hook",
+    "text": "The future does not wait.",
+    "displayText": "The future does not wait.",
+    "startMs": 3000,
+    "endMs": 4428
+  },
+  {
+    "sectionId": "judge-signal-hook",
+    "text": "New opportunities are already moving.",
+    "displayText": "New opportunities are already moving.",
+    "startMs": 4728,
+    "endMs": 6748
+  },
+  {
+    "sectionId": "judge-signal-hook",
+    "text": "Most people never see them.",
+    "displayText": "Most people never see them.",
+    "startMs": 6998,
+    "endMs": 8589
+  },
+  {
+    "sectionId": "judge-product-reveal",
+    "text": "Opportunity Radar changes that.",
+    "displayText": "Opportunity Radar changes that.",
+    "startMs": 10000,
+    "endMs": 12009
+  },
+  {
+    "sectionId": "judge-meet-marcus",
+    "text": "Meet Marcus, a customer service",
+    "displayText": "Meet Marcus, a customer service",
+    "startMs": 15000,
+    "endMs": 16870
+  },
+  {
+    "sectionId": "judge-meet-marcus",
+    "text": "representative in Las Vegas.",
+    "displayText": "representative in Las Vegas.",
+    "startMs": 16870,
+    "endMs": 18367
+  },
+  {
+    "sectionId": "judge-marcus-constraints",
+    "text": "He wants twenty-five hundred dollars",
+    "displayText": "He wants twenty-five hundred dollars",
+    "startMs": 21000,
+    "endMs": 22851
+  },
+  {
+    "sectionId": "judge-marcus-constraints",
+    "text": "in additional monthly income.",
+    "displayText": "in additional monthly income.",
+    "startMs": 22851,
+    "endMs": 24332
+  },
+  {
+    "sectionId": "judge-marcus-constraints",
+    "text": "He has evenings, weekends,",
+    "displayText": "He has evenings, weekends,",
+    "startMs": 24532,
+    "endMs": 26065
+  },
+  {
+    "sectionId": "judge-marcus-constraints",
+    "text": "and a three-hundred-dollar starting budget.",
+    "displayText": "and a three-hundred-dollar starting budget.",
+    "startMs": 26065,
+    "endMs": 27980
+  },
+  {
+    "sectionId": "judge-ai-preparation",
+    "text": "He knows AI may change",
+    "displayText": "He knows AI may change",
+    "startMs": 30000,
+    "endMs": 31209
+  },
+  {
+    "sectionId": "judge-ai-preparation",
+    "text": "parts of his work,",
+    "displayText": "parts of his work,",
+    "startMs": 31209,
+    "endMs": 32177
+  },
+  {
+    "sectionId": "judge-ai-preparation",
+    "text": "but he does not know",
+    "displayText": "but he does not know",
+    "startMs": 32177,
+    "endMs": 33386
+  },
+  {
+    "sectionId": "judge-ai-preparation",
+    "text": "where to begin preparing.",
+    "displayText": "where to begin preparing.",
+    "startMs": 33386,
+    "endMs": 34354
+  },
+  {
+    "sectionId": "judge-start-with-marcus",
+    "text": "Opportunity Radar begins with Marcus,",
+    "displayText": "Opportunity Radar begins with Marcus,",
+    "startMs": 38500,
+    "endMs": 40288
+  },
+  {
+    "sectionId": "judge-start-with-marcus",
+    "text": "not a generic search box.",
+    "displayText": "not a generic search box.",
+    "startMs": 40288,
+    "endMs": 42076
+  },
+  {
+    "sectionId": "judge-profile-attributes",
+    "text": "It analyzes his skills, goals,",
+    "displayText": "It analyzes his skills, goals,",
+    "startMs": 44000,
+    "endMs": 45896
+  },
+  {
+    "sectionId": "judge-profile-attributes",
+    "text": "schedule, budget, and location.",
+    "displayText": "schedule, budget, and location.",
+    "startMs": 45896,
+    "endMs": 47413
+  },
+  {
+    "sectionId": "judge-explainable-scoring",
+    "text": "Then it builds a personalized",
+    "displayText": "Then it builds a personalized",
+    "startMs": 51000,
+    "endMs": 52945
+  },
+  {
+    "sectionId": "judge-explainable-scoring",
+    "text": "opportunity profile and ranks",
+    "displayText": "opportunity profile and ranks",
+    "startMs": 52945,
+    "endMs": 54500
+  },
+  {
+    "sectionId": "judge-explainable-scoring",
+    "text": "relevant options using explainable scoring.",
+    "displayText": "relevant options using explainable scoring.",
+    "startMs": 54500,
+    "endMs": 56445
+  },
+  {
+    "sectionId": "judge-result-detail",
+    "text": "Each result shows why it matches,",
+    "displayText": "Each result shows why it matches,",
+    "startMs": 60000,
+    "endMs": 62319
+  },
+  {
+    "sectionId": "judge-result-detail",
+    "text": "the supporting evidence, expected effort,",
+    "displayText": "the supporting evidence, expected effort,",
+    "startMs": 62319,
+    "endMs": 64252
+  },
+  {
+    "sectionId": "judge-result-detail",
+    "text": "estimated cost, and practical first steps.",
+    "displayText": "estimated cost, and practical first steps.",
+    "startMs": 64252,
+    "endMs": 66571
+  },
+  {
+    "sectionId": "judge-evidence-separation",
+    "text": "Verified information stays separate",
+    "displayText": "Verified information stays separate",
+    "startMs": 70000,
+    "endMs": 71863
+  },
+  {
+    "sectionId": "judge-evidence-separation",
+    "text": "from AI strategic guidance.",
+    "displayText": "from AI strategic guidance.",
+    "startMs": 71863,
+    "endMs": 73727
+  },
+  {
+    "sectionId": "judge-evidence-separation",
+    "text": "Users can see what is known",
+    "displayText": "Users can see what is known",
+    "startMs": 73927,
+    "endMs": 75808
+  },
+  {
+    "sectionId": "judge-evidence-separation",
+    "text": "and what still requires verification.",
+    "displayText": "and what still requires verification.",
+    "startMs": 75808,
+    "endMs": 77375
+  },
+  {
+    "sectionId": "judge-future-outlook",
+    "text": "The AI Future Outlook shows",
+    "displayText": "The AI Future Outlook shows",
+    "startMs": 79000,
+    "endMs": 80585
+  },
+  {
+    "sectionId": "judge-future-outlook",
+    "text": "how Marcus\u2019s work may evolve",
+    "displayText": "how Marcus\u2019s work may evolve",
+    "startMs": 80585,
+    "endMs": 82171
+  },
+  {
+    "sectionId": "judge-future-outlook",
+    "text": "without pretending to predict the future.",
+    "displayText": "without pretending to predict the future.",
+    "startMs": 82171,
+    "endMs": 84074
+  },
+  {
+    "sectionId": "judge-preparation",
+    "text": "Preparation beats prediction.",
+    "displayText": "Preparation beats prediction.",
+    "startMs": 87500,
+    "endMs": 89242
+  },
+  {
+    "sectionId": "judge-transition-plan",
+    "text": "The Opportunity Transition Plan",
+    "displayText": "The Opportunity Transition Plan",
+    "startMs": 90000,
+    "endMs": 91689
+  },
+  {
+    "sectionId": "judge-transition-plan",
+    "text": "turns discovery into action:",
+    "displayText": "turns discovery into action:",
+    "startMs": 91689,
+    "endMs": 93378
+  },
+  {
+    "sectionId": "judge-transition-plan",
+    "text": "immediate steps,",
+    "displayText": "immediate steps,",
+    "startMs": 93578,
+    "endMs": 94798
+  },
+  {
+    "sectionId": "judge-transition-plan",
+    "text": "short experiments,",
+    "displayText": "short experiments,",
+    "startMs": 95048,
+    "endMs": 96313
+  },
+  {
+    "sectionId": "judge-transition-plan",
+    "text": "and longer-term pathways.",
+    "displayText": "and longer-term pathways.",
+    "startMs": 96563,
+    "endMs": 98188
+  },
+  {
+    "sectionId": "judge-clear-next-move",
+    "text": "Opportunity is useful.",
+    "displayText": "Opportunity is useful.",
+    "startMs": 99000,
+    "endMs": 100428
+  },
+  {
+    "sectionId": "judge-clear-next-move",
+    "text": "A clear next move is better.",
+    "displayText": "A clear next move is better.",
+    "startMs": 100628,
+    "endMs": 102195
+  },
+  {
+    "sectionId": "judge-built-with",
+    "text": "Opportunity Radar was built",
+    "displayText": "Opportunity Radar was built",
+    "startMs": 105000,
+    "endMs": 107020
+  },
+  {
+    "sectionId": "judge-built-with",
+    "text": "with Codex and GPT-5.6.",
+    "displayText": "with Codex and GPT-5.6.",
+    "startMs": 107020,
+    "endMs": 109040
+  },
+  {
+    "sectionId": "judge-codex-contribution",
+    "text": "Codex accelerated the application,",
+    "displayText": "Codex accelerated the application,",
+    "startMs": 111000,
+    "endMs": 113023
+  },
+  {
+    "sectionId": "judge-codex-contribution",
+    "text": "scoring engine, automation, and testing,",
+    "displayText": "scoring engine, automation, and testing,",
+    "startMs": 113023,
+    "endMs": 115553
+  },
+  {
+    "sectionId": "judge-codex-contribution",
+    "text": "video pipeline, documentation, and deployment.",
+    "displayText": "video pipeline, documentation, and deployment.",
+    "startMs": 115553,
+    "endMs": 118082
+  },
+  {
+    "sectionId": "judge-gpt-contribution",
+    "text": "GPT-5.6 helped shape the",
+    "displayText": "GPT-5.6 helped shape the",
+    "startMs": 121000,
+    "endMs": 123103
+  },
+  {
+    "sectionId": "judge-gpt-contribution",
+    "text": "opportunity intelligence, responsible AI language,",
+    "displayText": "opportunity intelligence, responsible AI language,",
+    "startMs": 123103,
+    "endMs": 125732
+  },
+  {
+    "sectionId": "judge-gpt-contribution",
+    "text": "product reasoning, and user experience.",
+    "displayText": "product reasoning, and user experience.",
+    "startMs": 125732,
+    "endMs": 128361
+  },
+  {
+    "sectionId": "judge-next-opportunity",
+    "text": "The next opportunity is",
+    "displayText": "The next opportunity is",
+    "startMs": 130000,
+    "endMs": 131247
+  },
+  {
+    "sectionId": "judge-next-opportunity",
+    "text": "already out there.",
+    "displayText": "already out there.",
+    "startMs": 131247,
+    "endMs": 132183
+  },
+  {
+    "sectionId": "judge-discover-it",
+    "text": "The question is whether",
+    "displayText": "The question is whether",
+    "startMs": 136000,
+    "endMs": 137324
+  },
+  {
+    "sectionId": "judge-discover-it",
+    "text": "you will discover it.",
+    "displayText": "you will discover it.",
+    "startMs": 137444,
+    "endMs": 138581
+  },
+  {
+    "sectionId": "judge-final-lockup",
+    "text": "Opportunity Radar.",
+    "displayText": "Opportunity Radar.",
+    "startMs": 140000,
+    "endMs": 141358
+  },
+  {
+    "sectionId": "judge-final-lockup",
+    "text": "Discover your next opportunity",
+    "displayText": "Discover your next opportunity",
+    "startMs": 141758,
+    "endMs": 143094
+  },
+  {
+    "sectionId": "judge-final-lockup",
+    "text": "before you need it.",
+    "displayText": "before you need it.",
+    "startMs": 143094,
+    "endMs": 144429
+  }
+]

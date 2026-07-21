@@ -1,0 +1,4 @@
+import { useCurrentFrame } from "remotion";
+import { theme } from "../styles/theme";
+
+export const RadarSweep = ({ size = 760, opacity = .52 }: { size?: number; opacity?: number }) => { const frame = useCurrentFrame(); return <div style={{ width: size, height: size, borderRadius: "50%", position: "relative", border: `2px solid ${theme.green}55`, background: `repeating-radial-gradient(circle,transparent 0 88px,${theme.green}35 90px,transparent 92px)`, overflow: "hidden" }}><div style={{ position: "absolute", inset: 0, borderRadius: "50%", opacity, rotate: `${frame * 1.4}deg`, background: `conic-gradient(from 0deg,transparent 0 74%,${theme.green}09 84%,${theme.green}85 99%,transparent 100%)` }} /><div style={{ position: "absolute", left: "50%", top: 0, bottom: 0, width: 1, background: `${theme.green}2b` }} /><div style={{ position: "absolute", top: "50%", left: 0, right: 0, height: 1, background: `${theme.green}2b` }} /></div>; };

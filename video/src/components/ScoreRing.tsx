@@ -1,0 +1,5 @@
+import { interpolate, useCurrentFrame } from "remotion";
+import { theme } from "../styles/theme";
+import { typography } from "../styles/typography";
+
+export const ScoreRing = ({ score, size = 180, label = "MATCH", color = theme.gold }: { score: number; size?: number; label?: string; color?: string }) => { const frame = useCurrentFrame(); const value = Math.round(interpolate(frame, [4, 28], [0, score], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })); return <div style={{ width: size, height: size, borderRadius: "50%", display: "grid", placeItems: "center", background: `conic-gradient(${color} ${value * 3.6}deg,${theme.line} 0)`, boxShadow: `0 0 50px ${color}18` }}><div style={{ width: size - 16, height: size - 16, borderRadius: "50%", background: theme.navy, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}><strong style={{ fontFamily: typography.mono, fontSize: size * .32, color: theme.white }}>{value}</strong><span style={{ fontFamily: typography.mono, fontWeight: 750, fontSize: size * .09, color }}>{label}</span></div></div>; };

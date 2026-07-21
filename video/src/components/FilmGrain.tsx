@@ -1,0 +1,3 @@
+import { useCurrentFrame } from "remotion";
+
+export const FilmGrain = ({ opacity = .055 }: { opacity?: number }) => { const frame = useCurrentFrame(); const x = (frame * 37) % 140; const y = (frame * 61) % 140; return <div style={{ position: "absolute", inset: 0, pointerEvents: "none", zIndex: 80, opacity, mixBlendMode: "soft-light", backgroundImage: "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.65'/%3E%3C/svg%3E\")", backgroundSize: "140px 140px", backgroundPosition: `${x}px ${y}px` }} />; };

@@ -1,0 +1,6 @@
+import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { RadarSweep } from "../components/RadarSweep";
+import { theme } from "../styles/theme";
+import { typography } from "../styles/typography";
+
+export const EndCard = ({ vertical = false }: { vertical?: boolean }) => { const frame = useCurrentFrame(); const show = interpolate(frame, [0, 18], [0, 1], { extrapolateRight: "clamp" }); return <AbsoluteFill style={{ background: theme.ink, alignItems: "center", justifyContent: "center" }}><div style={{ position: "absolute", opacity: .38 * show, scale: vertical ? .9 : .72 }}><RadarSweep size={900} opacity={.32} /></div><div style={{ position: "relative", textAlign: "center", opacity: show, scale: .96 + show * .04, padding: vertical ? 60 : 0 }}><div style={{ color: theme.green, fontFamily: typography.mono, fontWeight: 900, fontSize: vertical ? 58 : 70, letterSpacing: vertical ? 3 : 7 }}>OPPORTUNITY RADAR</div><div style={{ marginTop: 28, color: theme.white, fontFamily: typography.family, fontWeight: 850, fontSize: vertical ? 58 : 64, lineHeight: 1.04, maxWidth: vertical ? 900 : 1380 }}>DISCOVER YOUR NEXT OPPORTUNITY BEFORE YOU NEED IT</div><div style={{ marginTop: 42, color: theme.gold, fontFamily: typography.mono, fontWeight: 800, fontSize: vertical ? 26 : 24, letterSpacing: 4 }}>BUILT WITH OPENAI</div></div></AbsoluteFill>; };

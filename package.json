@@ -19,6 +19,17 @@
     "video:render:30": "npm --prefix video run render:30",
     "video:render:all": "npm --prefix video run render:all",
     "video:validate": "npm --prefix video run validate",
+    "video:voice": "npm --prefix video run voice",
+    "video:build-week": "npm --prefix video run build-week",
+    "video:build-week:clean": "npm --prefix video run build-week:clean",
+    "video:build-week:captioned": "npm --prefix video run build-week:captioned",
+    "video:build-week:validate": "npm --prefix video run build-week:validate",
+    "video:judge-cut:voice": "npm --prefix video run judge-cut:voice",
+    "video:judge-cut": "npm --prefix video run judge-cut",
+    "video:judge-cut:clean": "npm --prefix video run judge-cut:clean",
+    "video:judge-cut:captioned": "npm --prefix video run judge-cut:captioned",
+    "video:judge-cut:validate": "npm --prefix video run judge-cut:validate",
+    "video:judge-cut:cleanmix": "npm --prefix video run judge-cut:cleanmix",
     "video:clean": "npm --prefix video run clean"
   },
   "dependencies": {

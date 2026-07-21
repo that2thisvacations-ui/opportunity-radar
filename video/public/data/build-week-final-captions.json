@@ -1,0 +1,261 @@
+[
+  {
+    "sectionId": "signal-hook",
+    "text": "The future does not send invitations.",
+    "displayText": "The future does not send invitations.",
+    "startMs": 4000,
+    "endMs": 6543
+  },
+  {
+    "sectionId": "signal-hook",
+    "text": "It sends signals.",
+    "displayText": "It sends signals.",
+    "startMs": 7193,
+    "endMs": 8551
+  },
+  {
+    "sectionId": "signals-everywhere",
+    "text": "Every day, new grants, training programs, business incentives, and income opportunities appear.",
+    "displayText": "Every day, new grants, training programs, business\nincentives, and income opportunities appear.",
+    "startMs": 11000,
+    "endMs": 16457
+  },
+  {
+    "sectionId": "signals-everywhere",
+    "text": "Most people never see them.",
+    "displayText": "Most people never see them.",
+    "startMs": 16807,
+    "endMs": 18641
+  },
+  {
+    "sectionId": "product-reveal",
+    "text": "Opportunity Radar was built to change that.",
+    "displayText": "Opportunity Radar was built to change that.",
+    "startMs": 22000,
+    "endMs": 24775
+  },
+  {
+    "sectionId": "meet-marcus",
+    "text": "Meet Marcus.",
+    "displayText": "Meet Marcus.",
+    "startMs": 29000,
+    "endMs": 30103
+  },
+  {
+    "sectionId": "meet-marcus",
+    "text": "He is a customer service representative in Las Vegas.",
+    "displayText": "He is a customer service\nrepresentative in Las Vegas.",
+    "startMs": 30853,
+    "endMs": 34290
+  },
+  {
+    "sectionId": "marcus-constraints",
+    "text": "He wants to earn an additional twenty-five hundred dollars each month.",
+    "displayText": "He wants to earn an additional\ntwenty-five hundred dollars each month.",
+    "startMs": 37000,
+    "endMs": 40843
+  },
+  {
+    "sectionId": "marcus-constraints",
+    "text": "He has evenings and weekends available, a three-hundred-dollar starting budget, and no clear place to begin.",
+    "displayText": "He has evenings and weekends available, a three-hundred-dollar\nstarting budget, and no clear place to begin.",
+    "startMs": 41193,
+    "endMs": 47729
+  },
+  {
+    "sectionId": "start-with-marcus",
+    "text": "Instead of asking Marcus to search through hundreds of websites, Opportunity Radar starts with something more important.",
+    "displayText": "Instead of asking Marcus to search through hundreds of websites,\nOpportunity Radar starts with something more important.",
+    "startMs": 49000,
+    "endMs": 55908
+  },
+  {
+    "sectionId": "start-with-marcus",
+    "text": "Marcus himself.",
+    "displayText": "Marcus himself.",
+    "startMs": 56258,
+    "endMs": 57605
+  },
+  {
+    "sectionId": "profile-attributes",
+    "text": "His skills.",
+    "displayText": "His skills.",
+    "startMs": 60000,
+    "endMs": 61080
+  },
+  {
+    "sectionId": "profile-attributes",
+    "text": "His schedule.",
+    "displayText": "His schedule.",
+    "startMs": 61480,
+    "endMs": 62559
+  },
+  {
+    "sectionId": "profile-attributes",
+    "text": "His goals.",
+    "displayText": "His goals.",
+    "startMs": 62959,
+    "endMs": 63993
+  },
+  {
+    "sectionId": "profile-attributes",
+    "text": "His budget.",
+    "displayText": "His budget.",
+    "startMs": 64393,
+    "endMs": 65403
+  },
+  {
+    "sectionId": "profile-attributes",
+    "text": "His location.",
+    "displayText": "His location.",
+    "startMs": 65803,
+    "endMs": 67080
+  },
+  {
+    "sectionId": "explainable-scoring",
+    "text": "Those details become a personalized opportunity profile.",
+    "displayText": "Those details become a\npersonalized opportunity profile.",
+    "startMs": 71000,
+    "endMs": 74773
+  },
+  {
+    "sectionId": "explainable-scoring",
+    "text": "The platform then evaluates relevant options using explainable scoring.",
+    "displayText": "The platform then evaluates relevant\noptions using explainable scoring.",
+    "startMs": 75123,
+    "endMs": 79535
+  },
+  {
+    "sectionId": "result-detail",
+    "text": "Each result shows why it matches, what evidence supports it,",
+    "displayText": "Each result shows why it matches,\nwhat evidence supports it,",
+    "startMs": 83000,
+    "endMs": 86425
+  },
+  {
+    "sectionId": "result-detail",
+    "text": "the expected effort, estimated cost, and practical first steps.",
+    "displayText": "the expected effort, estimated\ncost, and practical first steps.",
+    "startMs": 86675,
+    "endMs": 90820
+  },
+  {
+    "sectionId": "evidence-separation",
+    "text": "Verified information remains separate from AI-generated strategic guidance.",
+    "displayText": "Verified information remains separate\nfrom AI-generated strategic guidance.",
+    "startMs": 96000,
+    "endMs": 101016
+  },
+  {
+    "sectionId": "evidence-separation",
+    "text": "Users can see what is known, what is estimated, and what still needs verification.",
+    "displayText": "Users can see what is known, what is\nestimated, and what still needs verification.",
+    "startMs": 101366,
+    "endMs": 106184
+  },
+  {
+    "sectionId": "future-outlook",
+    "text": "The AI Future Outlook helps Marcus understand how his work may change without making exaggerated predictions.",
+    "displayText": "The AI Future Outlook helps Marcus understand how his\nwork may change without making exaggerated predictions.",
+    "startMs": 108000,
+    "endMs": 114815
+  },
+  {
+    "sectionId": "future-outlook",
+    "text": "Preparation beats prediction.",
+    "displayText": "Preparation beats prediction.",
+    "startMs": 115165,
+    "endMs": 117197
+  },
+  {
+    "sectionId": "transition-plan",
+    "text": "The Opportunity Transition Plan converts discovery into action.",
+    "displayText": "The Opportunity Transition Plan\nconverts discovery into action.",
+    "startMs": 119000,
+    "endMs": 122982
+  },
+  {
+    "sectionId": "transition-plan",
+    "text": "Immediate steps.",
+    "displayText": "Immediate steps.",
+    "startMs": 123332,
+    "endMs": 124725
+  },
+  {
+    "sectionId": "transition-plan",
+    "text": "Short experiments.",
+    "displayText": "Short experiments.",
+    "startMs": 125175,
+    "endMs": 126650
+  },
+  {
+    "sectionId": "transition-plan",
+    "text": "Longer-term pathways.",
+    "displayText": "Longer-term pathways.",
+    "startMs": 127100,
+    "endMs": 128807
+  },
+  {
+    "sectionId": "knowing-next",
+    "text": "Knowing what is possible is useful.",
+    "displayText": "Knowing what is possible is useful.",
+    "startMs": 132000,
+    "endMs": 134183
+  },
+  {
+    "sectionId": "knowing-next",
+    "text": "Knowing what to do next is powerful.",
+    "displayText": "Knowing what to do next is powerful.",
+    "startMs": 134533,
+    "endMs": 136773
+  },
+  {
+    "sectionId": "built-with-codex",
+    "text": "Opportunity Radar was built with Codex and GPT-5.6.",
+    "displayText": "Opportunity Radar was built with Codex and GPT-5.6.",
+    "startMs": 138000,
+    "endMs": 142540
+  },
+  {
+    "sectionId": "built-with-codex",
+    "text": "Codex accelerated implementation across the application, scoring engine, automation, testing, video pipeline, documentation, and deployment workflow.",
+    "displayText": "Codex accelerated implementation across the application, scoring engine,\nautomation, testing, video pipeline, documentation, and deployment workflow.",
+    "startMs": 142840,
+    "endMs": 152557
+  },
+  {
+    "sectionId": "gpt-contribution",
+    "text": "GPT-5.6 helped shape the opportunity intelligence, responsible AI language, product reasoning, and user experience.",
+    "displayText": "GPT-5.6 helped shape the opportunity intelligence, responsible\nAI language, product reasoning, and user experience.",
+    "startMs": 153000,
+    "endMs": 161301
+  },
+  {
+    "sectionId": "already-out-there",
+    "text": "The next opportunity is already out there.",
+    "displayText": "The next opportunity is already out there.",
+    "startMs": 162000,
+    "endMs": 164589
+  },
+  {
+    "sectionId": "discover-it",
+    "text": "The question is whether you will discover it.",
+    "displayText": "The question is whether you will discover it.",
+    "startMs": 166500,
+    "endMs": 168985
+  },
+  {
+    "sectionId": "final-lockup",
+    "text": "Opportunity Radar.",
+    "displayText": "Opportunity Radar.",
+    "startMs": 170600,
+    "endMs": 172156
+  },
+  {
+    "sectionId": "final-lockup",
+    "text": "Discover your next opportunity before you need it.",
+    "displayText": "Discover your next opportunity before you need it.",
+    "startMs": 172956,
+    "endMs": 175940
+  }
+]

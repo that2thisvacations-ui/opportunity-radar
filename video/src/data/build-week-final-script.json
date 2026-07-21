@@ -1,0 +1,204 @@
+{
+  "durationSeconds": 176,
+  "sections": [
+    {
+      "id": "signal-hook",
+      "scene": "signal",
+      "start": 4,
+      "end": 11,
+      "text": "The future does not send invitations. It sends signals.",
+      "phrases": [
+        { "text": "The future does not send invitations.", "pauseAfter": 0.65 },
+        { "text": "It sends signals.", "pauseAfter": 1.1 }
+      ]
+    },
+    {
+      "id": "signals-everywhere",
+      "scene": "signal",
+      "start": 11,
+      "end": 22,
+      "text": "Every day, new grants, training programs, business incentives, and income opportunities appear. Most people never see them.",
+      "phrases": [
+        { "text": "Every day, new grants, training programs, business incentives, and income opportunities appear.", "pauseAfter": 0.35 },
+        { "text": "Most people never see them.", "pauseAfter": 0.8 }
+      ]
+    },
+    {
+      "id": "product-reveal",
+      "scene": "signal",
+      "start": 22,
+      "end": 29,
+      "text": "Opportunity Radar was built to change that.",
+      "phrases": [
+        { "text": "Opportunity Radar was built to change that.", "pauseAfter": 0.5 }
+      ]
+    },
+    {
+      "id": "meet-marcus",
+      "scene": "marcus",
+      "start": 29,
+      "end": 37,
+      "text": "Meet Marcus. He is a customer service representative in Las Vegas.",
+      "phrases": [
+        { "text": "Meet Marcus.", "pauseAfter": 0.75 },
+        { "text": "He is a customer service representative in Las Vegas.", "pauseAfter": 0.35 }
+      ]
+    },
+    {
+      "id": "marcus-constraints",
+      "scene": "marcus",
+      "start": 37,
+      "end": 49,
+      "text": "He wants to earn an additional twenty-five hundred dollars each month. He has evenings and weekends available, a three-hundred-dollar starting budget, and no clear place to begin.",
+      "phrases": [
+        { "text": "He wants to earn an additional twenty-five hundred dollars each month.", "pauseAfter": 0.35 },
+        { "text": "He has evenings and weekends available, a three-hundred-dollar starting budget, and no clear place to begin.", "pauseAfter": 0.45 }
+      ]
+    },
+    {
+      "id": "start-with-marcus",
+      "scene": "marcus",
+      "start": 49,
+      "end": 60,
+      "text": "Instead of asking Marcus to search through hundreds of websites, Opportunity Radar starts with something more important. Marcus himself.",
+      "phrases": [
+        { "text": "Instead of asking Marcus to search through hundreds of websites, Opportunity Radar starts with something more important.", "pauseAfter": 0.35 },
+        { "text": "Marcus himself.", "pauseAfter": 0.9 }
+      ]
+    },
+    {
+      "id": "profile-attributes",
+      "scene": "radar",
+      "start": 60,
+      "end": 71,
+      "text": "His skills. His schedule. His goals. His budget. His location.",
+      "phrases": [
+        { "text": "His skills.", "pauseAfter": 0.4 },
+        { "text": "His schedule.", "pauseAfter": 0.4 },
+        { "text": "His goals.", "pauseAfter": 0.4 },
+        { "text": "His budget.", "pauseAfter": 0.4 },
+        { "text": "His location.", "pauseAfter": 0.55 }
+      ]
+    },
+    {
+      "id": "explainable-scoring",
+      "scene": "radar",
+      "start": 71,
+      "end": 83,
+      "text": "Those details become a personalized opportunity profile. The platform then evaluates relevant options using explainable scoring.",
+      "phrases": [
+        { "text": "Those details become a personalized opportunity profile.", "pauseAfter": 0.35 },
+        { "text": "The platform then evaluates relevant options using explainable scoring.", "pauseAfter": 0.45 }
+      ]
+    },
+    {
+      "id": "result-detail",
+      "scene": "radar",
+      "start": 83,
+      "end": 96,
+      "text": "Each result shows why it matches, what evidence supports it, the expected effort, estimated cost, and practical first steps.",
+      "phrases": [
+        { "text": "Each result shows why it matches, what evidence supports it,", "pauseAfter": 0.25 },
+        { "text": "the expected effort, estimated cost, and practical first steps.", "pauseAfter": 0.45 }
+      ]
+    },
+    {
+      "id": "evidence-separation",
+      "scene": "radar",
+      "start": 96,
+      "end": 108,
+      "text": "Verified information remains separate from AI-generated strategic guidance. Users can see what is known, what is estimated, and what still needs verification.",
+      "phrases": [
+        { "text": "Verified information remains separate from AI-generated strategic guidance.", "pauseAfter": 0.35 },
+        { "text": "Users can see what is known, what is estimated, and what still needs verification.", "pauseAfter": 0.45 }
+      ]
+    },
+    {
+      "id": "future-outlook",
+      "scene": "action",
+      "start": 108,
+      "end": 119,
+      "text": "The AI Future Outlook helps Marcus understand how his work may change without making exaggerated predictions. Preparation beats prediction.",
+      "phrases": [
+        { "text": "The AI Future Outlook helps Marcus understand how his work may change without making exaggerated predictions.", "pauseAfter": 0.35 },
+        { "text": "Preparation beats prediction.", "pauseAfter": 0.9 }
+      ]
+    },
+    {
+      "id": "transition-plan",
+      "scene": "action",
+      "start": 119,
+      "end": 132,
+      "text": "The Opportunity Transition Plan converts discovery into action. Immediate steps. Short experiments. Longer-term pathways.",
+      "phrases": [
+        { "text": "The Opportunity Transition Plan converts discovery into action.", "pauseAfter": 0.35 },
+        { "text": "Immediate steps.", "pauseAfter": 0.45 },
+        { "text": "Short experiments.", "pauseAfter": 0.45 },
+        { "text": "Longer-term pathways.", "pauseAfter": 0.55 }
+      ]
+    },
+    {
+      "id": "knowing-next",
+      "scene": "action",
+      "start": 132,
+      "end": 138,
+      "text": "Knowing what is possible is useful. Knowing what to do next is powerful.",
+      "phrases": [
+        { "text": "Knowing what is possible is useful.", "pauseAfter": 0.35 },
+        { "text": "Knowing what to do next is powerful.", "pauseAfter": 0.5 }
+      ]
+    },
+    {
+      "id": "built-with-codex",
+      "scene": "codex",
+      "start": 138,
+      "end": 153,
+      "text": "Opportunity Radar was built with Codex and GPT-5.6. Codex accelerated implementation across the application, scoring engine, automation, testing, video pipeline, documentation, and deployment workflow.",
+      "phrases": [
+        { "text": "Opportunity Radar was built with Codex and GPT-5.6.", "pauseAfter": 0.3 },
+        { "text": "Codex accelerated implementation across the application, scoring engine, automation, testing, video pipeline, documentation, and deployment workflow.", "pauseAfter": 0.25 }
+      ]
+    },
+    {
+      "id": "gpt-contribution",
+      "scene": "codex",
+      "start": 153,
+      "end": 162,
+      "text": "GPT-5.6 helped shape the opportunity intelligence, responsible AI language, product reasoning, and user experience.",
+      "phrases": [
+        { "text": "GPT-5.6 helped shape the opportunity intelligence, responsible AI language, product reasoning, and user experience.", "pauseAfter": 0.55 }
+      ]
+    },
+    {
+      "id": "already-out-there",
+      "scene": "close",
+      "start": 162,
+      "end": 166.5,
+      "text": "The next opportunity is already out there.",
+      "phrases": [
+        { "text": "The next opportunity is already out there.", "pauseAfter": 0.9 }
+      ]
+    },
+    {
+      "id": "discover-it",
+      "scene": "close",
+      "start": 166.5,
+      "end": 170.6,
+      "text": "The question is whether you will discover it.",
+      "phrases": [
+        { "text": "The question is whether you will discover it.", "pauseAfter": 0.8 }
+      ]
+    },
+    {
+      "id": "final-lockup",
+      "scene": "close",
+      "start": 170.6,
+      "end": 176,
+      "text": "Opportunity Radar. Discover your next opportunity before you need it.",
+      "phrases": [
+        { "text": "Opportunity Radar.", "pauseAfter": 0.8 },
+        { "text": "Discover your next opportunity before you need it.", "pauseAfter": 0.02 }
+      ]
+    }
+  ]
+}

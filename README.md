@@ -83,10 +83,15 @@ The self-contained faceless launch-film system is in `video/`. It uses Remotion,
 ```bash
 npm run video:install
 npm run video:preview
+npm run video:voice
+npm run video:build-week
+npm run video:build-week:validate
+npm run video:judge-cut
+npm run video:judge-cut:validate
 npm run video:render:all
 npm run video:validate
 ```
 
-Individual stages are available through `video:capture`, `video:render:180`, `video:render:60`, `video:render:30`, and `video:clean`. The full workflow starts the app when needed, resets and captures it, generates audio and captions, renders all masters, creates posters, and writes `video/output/render-report.json`.
+The recommended competition upload is the 147-second Judge Cut at `video/output/opportunity-radar-build-week-judge-cut.mp4`. It preserves the 176-second Build Week master, uses the configured founder OpenVoice reference, and ships clean, captioned, SRT, poster, and validation-report derivatives. Existing Build Week and legacy edits remain available through `video:build-week`, `video:capture`, `video:render:180`, `video:render:60`, `video:render:30`, and `video:clean`.
 
 Requirements: Node.js 20+, Chrome or Playwright Chromium, and FFmpeg/ffprobe. See [video/README.md](video/README.md) for capture, editing, audio, voiceover, and regeneration details.
